@@ -10,10 +10,6 @@ SmalltalkCISpec {
     'scripts/exportApp.st'
   ],
   #testing : { 
-    #failOnZeroTests : false,
-    #categories : [ 'MyPage' ],
-    #coverage : {
-      #packages : [ 'MyPage' ]
-    }
+    #failOnZeroTests : false
   }
 }
